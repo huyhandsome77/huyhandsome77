@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">HUY.DEV — Nguyen Anh Huy</title><desc id="desc">Editorial graphic with oversized typography, lime-green accent and a geometric H monogram. Backend engineering and QA automation.</desc>
+<defs><pattern id="lines" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13L13 0" stroke="#d5fc50" stroke-opacity=".17" stroke-width="1"/></pattern><clipPath id="mark"><path d="M704 86H755V167H820V86H871V304H820V218H755V304H704Z"/></clipPath></defs>
+<rect width="1000" height="390" fill="#111211"/><rect x="0" y="0" width="1000" height="7" fill="#d5fc50"/>
+<g font-family="monospace" font-size="14" fill="#c6c9bd"><text x="32" y="38">PERSONAL INDEX / 01</text><text x="968" y="38" text-anchor="end">VIET NAM  /  UTH</text></g><path d="M32 56H968" stroke="#42453c"/>
+<g font-family="sans-serif" font-weight="bold"><text x="24" y="191" font-size="151" letter-spacing="-10" fill="#f4f5ed">HUY<tspan fill="#d5fc50">.</tspan></text><text x="34" y="234" font-size="22" letter-spacing="3" fill="#f4f5ed">NGUYEN ANH HUY</text><text x="34" y="280" font-size="23" fill="#d5fc50">Backend engineering.</text><text x="34" y="308" font-size="23" fill="#d5fc50">Software reliability.</text></g>
+<path d="M606 74V320" stroke="#42453c"/><rect x="626" y="74" width="342" height="246" fill="url(#lines)"/><rect x="646" y="84" width="300" height="226" fill="#111211"/>
+<g fill="none" stroke="#454a3e" stroke-width="1"><circle cx="787" cy="195" r="116"/><circle cx="787" cy="195" r="91"/><path d="M655 195H919M787 79V311"/></g>
+<path d="M704 86H755V167H820V86H871V304H820V218H755V304H704Z" fill="#d5fc50"/><g clip-path="url(#mark)" stroke="#111211" stroke-width="3" opacity=".85"><path d="M675 291L901 65M675 309L901 83M675 327L901 101M675 345L901 119M675 363L901 137M675 381L901 155M675 399L901 173"/></g>
+<g fill="#d5fc50"><rect x="636" y="82" width="8" height="8"/><rect x="950" y="302" width="8" height="8"/></g>
+<path d="M32 335H968" stroke="#42453c"/><g font-family="monospace" font-size="13"><text x="34" y="360" fill="#c6c9bd">DESIGN / BUILD / VERIFY</text><text x="968" y="360" text-anchor="end" fill="#d5fc50">@HUYHANDSOME77</text></g>
+</svg>
