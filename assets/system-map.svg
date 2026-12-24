@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="t d">
+<title id="t">Engineering focus map</title><desc id="d">API requests flow into authentication and authorization, business logic and database. Testing, observability and delivery span the system. Conceptual diagram.</desc>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#263a4e" stroke-opacity=".35"/></pattern><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#52c9d3"/></marker></defs>
+<rect x="1" y="1" width="998" height="222" rx="12" fill="#0b1320" stroke="#34485d"/><rect x="12" y="12" width="976" height="200" fill="url(#g)"/>
+<text x="26" y="30" fill="#91a8bf" font-size="12" font-family="monospace" letter-spacing="1">ENGINEERING FOCUS // CONCEPTUAL SYSTEM MAP</text>
+<g stroke="#52c9d3" stroke-width="1.6" marker-end="url(#arrow)"><path d="M234 92H267"/><path d="M478 92H511"/><path d="M722 92H755"/></g>
+<g font-family="monospace" font-size="13">
+<g transform="translate(26 57)"><rect width="208" height="70" rx="6" fill="#122238" stroke="#3c6685"/><text x="14" y="27" fill="#8cbcff" font-weight="bold">01 / API GATEWAY</text><text x="14" y="49" fill="#a5b8cd" font-size="12">REST / Validation</text></g>
+<g transform="translate(270 57)"><rect width="208" height="70" rx="6" fill="#10272d" stroke="#38776e"/><text x="14" y="27" fill="#68e5ce" font-weight="bold">02 / SECURITY</text><text x="14" y="49" fill="#a5b8cd" font-size="12">JWT / RBAC</text></g>
+<g transform="translate(514 57)"><rect width="208" height="70" rx="6" fill="#18243a" stroke="#4d638c"/><text x="14" y="27" fill="#a9b8ff" font-weight="bold">03 / DOMAIN</text><text x="14" y="49" fill="#a5b8cd" font-size="12">Services / Rules</text></g>
+<g transform="translate(758 57)"><rect width="216" height="70" rx="6" fill="#122238" stroke="#3c6685"/><text x="14" y="27" fill="#8cbcff" font-weight="bold">04 / DATA LAYER</text><text x="14" y="49" fill="#a5b8cd" font-size="12">PostgreSQL / Prisma</text></g>
+</g>
+<g stroke="#49667c" fill="none" stroke-dasharray="4 4"><path d="M130 127V151H866V127M374 127V151M618 127V151M500 151V166"/></g>
+<rect x="26" y="166" width="948" height="34" rx="5" fill="#10232b" stroke="#32616a"/>
+<text x="500" y="188" text-anchor="middle" fill="#8be6d8" font-family="monospace" font-size="13">CROSS-CUTTING: API TESTING  /  INTEGRATION TESTS  /  CI/CD  /  OBSERVABILITY</text>
+</svg>

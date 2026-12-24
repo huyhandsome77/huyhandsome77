@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">HUY.DEV — Nguyen Anh Huy</title><desc id="desc">Backend engineering, API security and QA automation. A custom cyber terminal banner.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1323"/><stop offset="1" stop-color="#050911"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#54f6e3"/><stop offset="1" stop-color="#7aa5ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#176d91" stop-opacity=".28"/><stop offset="1" stop-color="#0b1220" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#7aa5ff" stroke-opacity=".095"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="328" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="330" fill="url(#bg)"/><rect width="1000" height="330" fill="url(#grid)"/><ellipse cx="745" cy="165" rx="365" ry="245" fill="url(#halo)"/>
+ <path d="M0 42H1000M0 284H1000" stroke="#263a4e"/>
+ <g fill="#526a83" font-family="monospace" font-size="11"><text x="28" y="25">HUY.DEV / PERSONAL ENGINEERING SYSTEM</text><text x="972" y="25" text-anchor="end">PROFILE://HUYHANDSOME77</text></g>
+ <g fill="none" stroke="#2a7385" stroke-opacity=".8"><path d="M0 58H19L34 73H99M0 270H45L66 249H120M1000 64H958L934 88H882M1000 265H961L940 244H897"/><circle cx="99" cy="73" r="2.5"/><circle cx="120" cy="249" r="2.5"/><circle cx="882" cy="88" r="2.5"/><circle cx="897" cy="244" r="2.5"/></g>
+ <text x="48" y="103" fill="#54f6e3" font-family="monospace" font-size="13" letter-spacing="2">// BUILD. TEST. IMPROVE.</text>
+ <text x="44" y="163" fill="#eef5ff" font-family="Arial, sans-serif" font-weight="800" font-size="57" letter-spacing="-2">NGUYEN ANH HUY</text>
+ <text x="48" y="197" fill="url(#accent)" font-family="monospace" font-size="19" font-weight="bold">BACKEND ENGINEERING</text>
+ <text x="48" y="225" fill="#a6b8ce" font-family="monospace" font-size="14">API SECURITY / DATABASE DESIGN / QA AUTOMATION</text>
+ <g transform="translate(48 246)"><rect width="220" height="25" rx="4" fill="#102b32" stroke="#245459"/><circle cx="13" cy="12.5" r="3.5" fill="#54f6e3"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="24" y="17" fill="#a5e9da" font-family="monospace" font-size="11">SYSTEM STATE: BUILDING</text></g>
+ <g transform="translate(814 165)" fill="none">
+ <circle r="104" stroke="#263b52"/><circle r="92" stroke="#4dbdc8" stroke-opacity=".35" stroke-dasharray="2 8"/><circle r="77" stroke="#2c485d"/><circle r="63" stroke="#284356"/>
+ <g stroke="#54f6e3" stroke-width="2"><path d="M0 -104A104 104 0 0 1 104 0" stroke-dasharray="49 8 14 8"/><path d="M0 104A104 104 0 0 1 -104 0" stroke-dasharray="49 8 14 8"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/></g>
+ <path d="M0 -59L51 -29V29L0 59L-51 29V-29Z" fill="#0a1723" stroke="#5be7df" stroke-opacity=".7"/>
+ <path d="M-21 -16L-39 0L-21 16M21 -16L39 0L21 16M8 -24L-8 24" stroke="#70f2e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M-113 0H-93M93 0H113M0 -113V-93M0 93V113" stroke="#7194a9"/>
+ </g>
+ <g fill="#8198b0" font-family="monospace" font-size="11"><text x="29" y="308">01 / ENGINEERING MINDSET</text><text x="500" y="308" text-anchor="middle">UTH  ·  VIETNAM</text><text x="972" y="308" text-anchor="end">SHIP WITH PURPOSE_</text></g>
+ <rect x="0" y="40" width="1000" height="2" fill="#54f6e3" opacity=".08"><animate attributeName="y" values="43;281;43" dur="9s" repeatCount="indefinite"/></rect>
+</g><rect x="1" y="1" width="998" height="328" rx="14" fill="none" stroke="#324b61"/>
+</svg>
